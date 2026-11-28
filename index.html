@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spoonful - Food Delivery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main" class="skip">Skip to main content</a>
+    <header>
+        <h1 class="logo">Spoonful</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#restaurants">Restaurants</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main">
+        <section class="hero">
+            <h2>Hot food, at your door in minutes</h2>
+            <p>Order from the best restaurants in your city and get your meal fresh and fast.</p>
+            <a href="#restaurants" class="btn">Order Now</a>
+        </section>
+        <section>
+            <form class="search">
+                <label for="loc">Location</label>
+                <input type="text" id="loc" placeholder="Enter your location" required>
+                <label for="cat">Category</label>
+                <select id="cat">
+                    <option>All Categories</option>
+                    <option>Pizza</option>
+                    <option>Burgers</option>
+                    <option>Sushi</option>
+                    <option>Indian</option>
+                    <option>Desserts</option>
+                </select>
+                <button type="submit" class="btn">Search</button>
+            </form>
+        </section>
+        <section id="categories">
+            <h2>Browse by Category</h2>
+            <div class="grid">
+            <article><img src="https://img.icons8.com/color/96/000000/pizza.png" alt="Pizza"><h3>Pizza</h3></article>
+            <article><img src="https://img.icons8.com/color/96/000000/hamburger.png" alt="Burger"><h3>Burgers</h3></article>
+            <article><img src="https://img.icons8.com/color/96/000000/sushi.png" alt="Sushi"><h3>Sushi</h3></article>
+            <article><img src="https://img.icons8.com/color/96/000000/noodles.png" alt="Noodles"><h3>Noodles</h3></article>
+            <article><img src="https://img.icons8.com/color/96/000000/cupcake.png" alt="Cupcake"><h3>Desserts</h3></article>
+            </div>
+        </section>
+        <section id="restaurants">
+            <h2>Featured Restaurants</h2>
+            <div class="grid">
+            <article class="card">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=400&q=80" alt="Inside of a restaurant">
+            <h3>Pizza Corner</h3>
+            <p>Pizza, Italian</p>
+            <p>Rating: 4.8</p>
+            </article>
+            <article class="card">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=400&q=80" alt="Burger with fries">
+            <h3>Burger Barn</h3>
+            <p>Burgers, Fast Food</p>
+            <p>Rating: 4.6</p>
+            </article>
+            <article class="card">
+            <img src="https://plus.unsplash.com/premium_photo-1668146927669-f2edf6e86f6f?fm=jpg&q=60&w=400" alt="Plate of sushi">
+            <h3>Sushi Station</h3>
+            <p>Sushi, Japanese</p>
+            <p>Rating: 4.7</p>
+            </article>
+            <article class="card">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Plates of curry and rice">
+            <h3>Masala House</h3>
+            <p>Indian, Curry</p>
+            <p>Rating: 4.5</p>
+            </article>
+            </div>
+        </section>
+        <aside id="offers">
+        <h2>Offers</h2>
+        <ul>
+        <li>Get 30% off on your first order</li>
+        <li>Free delivery on orders above Rs. 500</li>
+        <li>Buy 1 Get 1 free on burgers every Friday</li>
+        </ul>
+        </aside>
+        <section id="reviews">
+        <h2>What Our Customers Say</h2>
+        <div class="grid">
+        <article class="card review">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Customer Sarah">
+        <p>"Ordering is so easy and the food always comes hot."</p>
+        <h3>Sarah</h3>
+        </article>
+        <article class="card review">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Customer James">
+        <p>"Great choice of restaurants and nice offers."</p>
+        <h3>James</h3>
+        </article>
+        <article class="card review">
+        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Customer Priya">
+        <p>"The app is simple to use and support is helpful."</p>
+        <h3>Priya</h3>
+        </article>
+        </div>
+        </section>
+    </main>
+    <footer id="contact">
+        <div>
+        <h3>Cities Served</h3>
+        <ul>
+        <li>Delhi</li>
+        <li>Mumbai</li>
+        <li>Pune</li>
+        </ul>
+        </div>
+        <div>
+        <h3>Contact</h3>
+        <ul>
+        <li><a href="mailto:help@spoonful.com">help@spoonful.com</a></li>
+        <li><a href="tel:+911234567890">+91 12345 67890</a></li>
+        </ul>
+        </div>
+        <p>&copy; 2026 Spoonful. All rights reserved.</p>
+    </footer>
+</body>
+</html>

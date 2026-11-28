@@ -1,0 +1,148 @@
+:root {
+--main: #2e9e5b;
+--dark: #1f2d26;
+--light: #f3faf5;
+--font: Arial, sans-serif;
+}
+html {
+font-size: 16px;
+}
+body {
+margin: 0;
+font-family: var(--font);
+color: var(--dark);
+background: var(--light);
+}
+a {
+text-decoration: none;
+color: inherit;
+}
+ul {
+list-style: none;
+padding: 0;
+}
+img {
+max-width: 100%;
+}
+.skip {
+position: absolute;
+left: -999px;
+}
+.skip:focus {
+left: 0;
+background: white;
+padding: 0.5rem;
+}
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 1rem 2rem;
+background: white;
+}
+.logo {
+margin: 0;
+color: var(--main);
+}
+nav ul {
+display: flex;
+gap: 1.5rem;
+margin: 0;
+}
+nav a:hover {
+color: var(--main);
+}
+section, aside {
+padding: 2rem;
+text-align: center;
+}
+.hero {
+background: linear-gradient(var(--main), #1f7a45);
+color: white;
+padding: 4rem 2rem;
+animation: fade 1.5s;
+}
+@keyframes fade {
+from { opacity: 0; }
+to { opacity: 1; }
+}
+.btn {
+display: inline-block;
+background: #ff7a29;
+color: white;
+border: none;
+padding: 0.7rem 1.5rem;
+border-radius: 2rem;
+font-size: 1rem;
+cursor: pointer;
+transition: all 0.25s ease;
+}
+.btn:hover {
+background: #e5651a;
+}
+.search {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 0.7rem;
+flex-wrap: wrap;
+}
+input, select {
+padding: 0.6rem;
+}
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+gap: 1.5rem;
+}
+article {
+background: white;
+padding: 1rem;
+border-radius: 0.5rem;
+transition: all 0.25s ease;
+}
+article:hover {
+transform: translateY(-5px);
+box-shadow: 0 4px 10px #ccc;
+}
+.card {
+text-align: left;
+}
+.review {
+text-align: center;
+}
+.review img {
+width: 4rem;
+border-radius: 50%;
+}
+aside {
+background: #d9f2e1;
+}
+footer {
+display: flex;
+justify-content: space-around;
+flex-wrap: wrap;
+background: var(--dark);
+color: white;
+padding: 2rem;
+}
+footer p {
+width: 100%;
+text-align: center;
+}
+@media (max-width: 768px) {
+header, nav ul {
+flex-direction: column;
+}
+.grid {
+grid-template-columns: 1fr;
+}
+}
+@media (max-width: 480px) {
+section, aside {
+padding: 1rem;
+}
+.hero {
+padding: 2rem 1rem;
+}
+}
